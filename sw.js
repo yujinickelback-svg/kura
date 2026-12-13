@@ -1,6 +1,6 @@
 // 蔵 service worker — アプリ本体をキャッシュしてオフラインで開けるようにする
 // 版を上げるときは CACHE の名前を変える
-const CACHE = "kura-v0.3.0";
+const CACHE = "kura-v0.3.1";
 const SHELL = ["./", "index.html", "manifest.json", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "shikkui.jpg", "yakisugi.jpg"];
 
 self.addEventListener("install", e => {
